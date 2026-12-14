@@ -1,11 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://proskillkit.com/</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/claude-skills.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/claude-cowork.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/claude-design.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/que-es-claude.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/legal.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/comparador.html</loc><lastmod>2026-12-13</lastmod></url>
-<url><loc>https://proskillkit.com/skills-claude-shopify.html</loc><lastmod>2026-12-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://proskillkit.com/</loc><lastmod>2026-12-14</lastmod>
+<video:video><video:thumbnail_loc>https://proskillkit.com/claude-en-practicas.jpg</video:thumbnail_loc><video:title>Claude está en prácticas</video:title><video:description>Si tu Claude responde como un becario, enséñale tu oficio con skills profesionales en español.</video:description><video:content_loc>https://proskillkit.com/claude-en-practicas.mp4</video:content_loc><video:duration>13</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://proskillkit.com/tu-tienda-te-roba-la-vida.jpg</video:thumbnail_loc><video:title>Tu tienda te está robando la vida</video:title><video:description>Pack Tiendas: 8 skills de Claude en español para tiendas online.</video:description><video:content_loc>https://proskillkit.com/tu-tienda-te-roba-la-vida.mp4</video:content_loc><video:duration>13</video:duration></video:video>
+<video:video><video:thumbnail_loc>https://proskillkit.com/mismo-claude-otro-nivel.jpg</video:thumbnail_loc><video:title>Mismo Claude, distinto nivel</video:title><video:description>La misma petición a Claude con y sin skill.</video:description><video:content_loc>https://proskillkit.com/mismo-claude-otro-nivel.mp4</video:content_loc><video:duration>13</video:duration></video:video>
+</url>
+<url><loc>https://proskillkit.com/claude-skills.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/claude-cowork.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/claude-design.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/que-es-claude.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/legal.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/comparador.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/skills-claude-shopify.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/limite-de-uso-claude.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/claude-se-queda-a-medias.html</loc><lastmod>2026-12-14</lastmod>
+</url>
+<url><loc>https://proskillkit.com/claude-ignora-instrucciones.html</loc><lastmod>2026-12-14</lastmod>
+</url>
 </urlset>
