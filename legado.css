@@ -1,0 +1,3 @@
+/* páginas anteriores con la identidad nueva */
+:root{--fog:var(--al);--paper:#d9dce0;--sheet:#f7f8f9;--ink:#15171a;--graph:#4d535b;--line:#bcc2c9;--ion:#15171a;--ion2:#ffd9cb;--flag:#a83200;--flag2:#ffd9cb}
+body{font-family:Mona,system-ui,sans-serif;background:var(--al)}h1,h2,h3,h4{font-family:Mona,system-ui,sans-serif!important;font-weight:600;font-stretch:118%;letter-spacing:-.035em;line-height:1.04}::selection{background:var(--se);color:var(--ti)}button,input,textarea,select{font-family:Mona,system-ui,sans-serif}
