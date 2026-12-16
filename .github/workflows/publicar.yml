@@ -1,0 +1,28 @@
+# Publica la web al subir web.tar.xz: lo descomprime, borra lo que indique borrar.txt y pide a Pages que construya.
+name: Publicar web.tar.xz
+on:
+  push:
+    branches: [main]
+    paths: [web.tar.xz]
+permissions:
+  contents: write
+  pages: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir y guardar
+        run: |
+          tar -xJf web.tar.xz --no-same-owner
+          if [ -f borrar.txt ]; then while IFS= read -r f; do case "$f" in ""|/*|*..*|.github*|CNAME) ;; *) rm -f -- "$f";; esac; done < borrar.txt; fi
+          rm -f web.tar.xz borrar.txt
+          git config user.name "ProSkillKit"
+          git config user.email "hola@proskillkit.com"
+          git add -A
+          git commit -qm "Publicar web.tar.xz" || exit 0
+          git push -q
+      - name: Construir Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
