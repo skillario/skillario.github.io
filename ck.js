@@ -20,10 +20,10 @@
     if(bar) return;
     bar=d.createElement('div');
     bar.setAttribute('role','dialog'); bar.setAttribute('aria-label','Cookies');
-    bar.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#111;color:#f5f5f2;padding:16px 18px;border-radius:14px;font:400 15px/1.45 system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;flex-wrap:wrap;gap:12px;align-items:center';
+    bar.style.cssText='position:fixed;left:12px;right:12px;bottom:calc('+(innerWidth<861?76:16)+'px + env(safe-area-inset-bottom));z-index:9999;max-width:520px;margin:0 auto;background:rgba(255,255,255,.94);backdrop-filter:blur(20px);color:#1d1d1f;padding:14px 16px;border-radius:20px;font:400 14px/1.4 -apple-system,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.18);display:flex;flex-wrap:wrap;gap:10px;align-items:center';
     bar.innerHTML='<p style="margin:0;flex:1 1 260px">Usamos cookies de análisis (Google Analytics) para saber qué páginas y herramientas te sirven. Solo si aceptas. <a href="legal.html" style="color:inherit">Más información</a></p>'+
-      '<span style="display:flex;gap:8px"><button type="button" data-ck="0" style="font:inherit;padding:8px 14px;border-radius:999px;border:1px solid #666;background:transparent;color:inherit;cursor:pointer">Rechazar</button>'+
-      '<button type="button" data-ck="1" style="font:inherit;padding:8px 14px;border-radius:999px;border:0;background:#f5f5f2;color:#111;cursor:pointer">Aceptar</button></span>';
+      '<span style="display:flex;gap:8px"><button type="button" data-ck="0" style="font:inherit;padding:8px 14px;border-radius:999px;border:0;background:#e8e8ed;color:inherit;cursor:pointer">Rechazar</button>'+
+      '<button type="button" data-ck="1" style="font:inherit;padding:8px 14px;border-radius:999px;border:0;background:#1d1d1f;color:#fff;cursor:pointer">Aceptar</button></span>';
     bar.addEventListener('click',function(e){var b=e.target.closest('[data-ck]'); if(b) save(b.getAttribute('data-ck'));});
     d.body.appendChild(bar);
   }
