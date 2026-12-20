@@ -19,3 +19,6 @@ var bu=D.querySelector('[data-bib]');if(bu){var L=[].slice.call(D.querySelectorA
  var f=function(){var q=nm(bu.value).split(/\s+/).filter(Boolean),s=so.getAttribute('aria-pressed')==='true',k=0;L.forEach(function(l){var o=nm(l.textContent+' '+l.dataset.x),v=q.every(function(w){return o.indexOf(w)>=0})&&(!s||l.dataset.p);l.hidden=!v;if(v)k++});D.querySelectorAll('.gr2').forEach(function(g){g.hidden=!g.querySelector('li:not([hidden])')});ct.textContent=k?k+(k===1?' prompt':' prompts'):'Nada con esas palabras. Prueba con otra.'};
  bu.oninput=f;so.onclick=function(){so.setAttribute('aria-pressed',so.getAttribute('aria-pressed')!=='true');f()};var q0=new URLSearchParams(location.search);if(q0.get('q'))bu.value=q0.get('q');if(q0.has('probados'))so.setAttribute('aria-pressed','true');f()}
 })();
+
+/* pestañas del ranking */
+(function(){var B=[].slice.call(document.querySelectorAll('[data-rk]'));B.forEach(function(b){b.onclick=function(){B.forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('[data-rl]').forEach(function(l){l.hidden=l.dataset.rl!==b.dataset.rk});b.scrollIntoView({block:'nearest',inline:'nearest'})}})})();
