@@ -22,3 +22,6 @@ var bu=D.querySelector('[data-bib]');if(bu){var L=[].slice.call(D.querySelectorA
 
 /* pestañas del ranking */
 (function(){var B=[].slice.call(document.querySelectorAll('[data-rk]'));B.forEach(function(b){b.onclick=function(){B.forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('[data-rl]').forEach(function(l){l.hidden=l.dataset.rl!==b.dataset.rk});b.scrollIntoView({block:'nearest',inline:'nearest'})}})})();
+
+/* abrir el prompt o la skill que pide la dirección */
+(function(){function a(){var e=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1))),d=e&&e.querySelector('details.dsp');if(d){d.open=true;e.scrollIntoView()}}a();addEventListener('hashchange',a)})();
