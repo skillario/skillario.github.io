@@ -1,0 +1,39 @@
+# ProSkillKit
+
+> Prompts y skills de IA en español de España, gratis y sin registro, con guías para elegir IA. Los prompts marcados como probados enseñan la respuesta real de la IA.
+
+## Guías
+- [Ranking de IA 2026](https://proskillkit.com/ranking-ia.html): Claude, ChatGPT, Gemini, DeepSeek, Grok, Muse, Perplexity, Mistral, Midjourney y ElevenLabs: qué hace mejor cada una y para quién es.
+- [Las mejores IA gratis](https://proskillkit.com/mejor-ia-gratis.html): ChatGPT, Claude, Gemini, DeepSeek y Muse gratis: qué modelo te dan, dónde se cortan y cuál elegir para estudiar, crear imágenes o trabajar.
+- [IA gratis sin registro](https://proskillkit.com/ia-gratis-sin-registro.html): ChatGPT y Gemini se pueden usar gratis en español sin registrarse. Claude y Copilot piden cuenta. Qué puedes hacer en cada una y qué pierdes.
+- [Claude vs ChatGPT vs Gemini](https://proskillkit.com/chatgpt-vs-claude-vs-gemini.html): Quién gana en español, escribiendo, creando webs, imágenes y vídeo. Votos a ciegas, precios en euros y qué da cada una gratis.
+- [Cuánto cuesta ChatGPT, Claude y Gemini](https://proskillkit.com/precios-ia.html): Precio en euros de ChatGPT Go y Plus, Claude Pro, Google AI Plus y Pro, Muse y Grok Bot. Qué da cada plan gratis y cuándo pagar.
+- [Claude IA: qué es, cuánto cuesta y si es gratis](https://proskillkit.com/que-es-claude.html): Claude es la IA de Anthropic. Tiene versión gratis en español, con límite cada 5 horas, y planes desde 17 $ al mes. Qué incluye cada uno.
+- [Claude Skills: qué son, cómo instalarlas y cuáles usar](https://proskillkit.com/claude-skills.html): Qué son las Claude Skills, cómo instalarlas paso a paso en Claude y Claude Code, cómo crear una y las mejores skills de Claude en español para trabajar. Con pack gratis.
+- [La mejor IA para estudiar](https://proskillkit.com/mejor-ia-para-estudiar.html): Gemini Notebook, antes NotebookLM, para estudiar con tu temario: límites gratis, cómo hacer tipo test y cinco prompts para copiar.
+- [La mejor IA para crear imágenes](https://proskillkit.com/mejor-ia-para-crear-imagenes.html): Ranking de diciembre con 7 millones de votos: ChatGPT, Microsoft, Muse, Nano Banana 3, Grok y cinco más. Y cuál usar para cada cosa.
+- [La mejor IA para crear vídeos](https://proskillkit.com/mejor-ia-para-crear-videos.html): Las diez IA de vídeo mejor valoradas en diciembre y qué clips puedes hacer gratis con Google Flow, Dreamina, Kling y Meta.
+- [La mejor IA para programar](https://proskillkit.com/mejor-ia-para-programar.html): Ranking de diciembre, qué te dan gratis Codex, Antigravity, Copilot y Cursor, y por qué Claude Code pide plan de pago.
+- [La mejor IA para hacer presentaciones](https://proskillkit.com/ia-para-hacer-presentaciones.html): Gamma, Canva, Copilot, Prezi y Visme: qué te dan gratis, cuál exporta a PowerPoint y tres prompts en español para preparar la presentación.
+- [La mejor IA para editar fotos gratis](https://proskillkit.com/ia-para-editar-fotos.html): Gemini, Canva, Photoroom, Adobe Express, Pixlr y remove.bg: qué edita gratis cada una, cuál deja marca de agua y prompts para copiar.
+- [Uso de la IA en España: estadísticas 2026](https://proskillkit.com/uso-ia-espana.html): Cuántas personas usan la IA en España, cuál prefieren, cuántas pagan y cuánto ha crecido cada una. Datos de GfK DAM, CNMC e IAB Spain.
+
+## Prompts y skills
+- [Prompts para ChatGPT, Claude y Gemini](https://proskillkit.com/biblioteca.html): 40 prompts gratis en español para copiar y pegar en ChatGPT, Claude o Gemini: trabajo, estudios, clientes, marketing y Excel. 20, ya probados.
+- [Skills de Claude en español](https://proskillkit.com/skills.html): 33 skills de IA en español, gratis y sin registro: correo, clientes, estudio, Excel y una para cada oficio. Puedes leerlas antes de instalarlas.
+- [50 prompts probados. 11 fallos.](https://proskillkit.com/probados.html): 50 prompts probados en Claude o ChatGPT. 11 fallaron. Lee la respuesta, el error y el arreglo antes de copiarlos.
+- [Prompts para empresas y autónomos](https://proskillkit.com/prompts-para-empresas.html): Prompts en español para 25 oficios: fontaneros, electricistas, peluquerías, asesorías y más. Cada oficio, con al menos una prueba publicada.
+- [Prompts para Excel](https://proskillkit.com/prompts-excel.html): Ocho prompts para Excel en español: pedir una fórmula, limpiar datos, entender un #N/D, tablas dinámicas, macros y gráficos.
+- [Prompts para fotos profesionales con ChatGPT y Gemini](https://proskillkit.com/prompts-fotos-profesionales.html): Doce prompts en español para copiar y pegar: foto de perfil, LinkedIn, pareja, familia, blanco y negro, mascotas y producto, en ChatGPT o Gemini.
+- [Prompts para estudiar con ChatGPT, Claude y Gemini](https://proskillkit.com/prompts-para-estudiar.html): Diez prompts para estudiar en español: entender un tema, preguntas tipo test, resumir apuntes, inglés, matemáticas y trabajos académicos. Para copiar.
+- [Prompts para currículum y buscar trabajo](https://proskillkit.com/prompts-para-curriculum.html): Ocho prompts para buscar trabajo: hacer el currículum, adaptarlo a una oferta, carta de presentación, perfil de LinkedIn y ensayar la entrevista.
+- [Prompts para resumir textos, PDF y vídeos](https://proskillkit.com/prompts-para-resumir.html): Ocho prompts en español para resumir un PDF, un texto académico, un libro, una reunión o un vídeo de YouTube con ChatGPT, Claude o Gemini.
+- [Prompts de marketing digital](https://proskillkit.com/prompts-marketing.html): Nueve prompts de marketing en español: cliente ideal, calendario de redes, anuncios, email marketing, textos de venta, SEO y análisis de la competencia.
+- [Prompts para profesores](https://proskillkit.com/prompts-para-profesores.html): Nueve prompts para docentes en español: situaciones de aprendizaje, rúbricas, exámenes, adaptaciones y mensajes a familias. Para ChatGPT, Claude o Gemini.
+
+## Herramientas
+- [Generador de prompts](https://proskillkit.com/generador-de-prompts.html): Rellena seis huecos y copia un prompt completo en español para ChatGPT, Claude, Gemini o una IA de imágenes. Sin registro.
+- [Mejorar un prompt, gratis](https://proskillkit.com/arregla-mi-prompt.html): Pega tu prompt y te decimos qué falla y te lo devolvemos ordenado, con los huecos que faltan por rellenar. Gratis y sin salir de tu navegador.
+- [Humanizar un texto de IA](https://proskillkit.com/humanizar-texto-ia.html): Pega un texto y te señalamos las frases hechas de la IA, una por una, con qué poner en su lugar. Gratis, sin registro ni límite.
+- [Contador de tokens](https://proskillkit.com/contador-de-tokens.html): Pega un texto y mira cuántos tokens, palabras y caracteres tiene, cuánto se tarda en leer y si cabe en X, Instagram o Google.
+- [¿Qué IA me conviene?](https://proskillkit.com/que-ia-me-conviene.html): ChatGPT, Claude, Gemini, Muse o Grok Bot: responde a cinco preguntas y te decimos cuál te conviene, con su precio en euros y lo que da gratis.
