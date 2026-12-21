@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Refactorizar código legado con Claude Code o Cursor sin romperlo: skill gratis</title><meta name="description" content="Skill gratis en formato SKILL.md y prompt para refactorizar código heredado sin cambiar lo que hace: mapa, tests de caracterización, pasos pequeños y fallos aparte. Probada ejecutando los tests."><link rel="canonical" href="https://proskillkit.com/skills/codigo/refactorizar-codigo-legado/"><meta name="robots" content="index,follow"><meta name="theme-color" content="#ffab84"><link rel="manifest" href="/app.webmanifest"><link rel="apple-touch-icon" href="/icono-192.png"><link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><rect y='2.500' width='24' height='19' rx='7' fill='%2332121f'/><rect x='6' y='8' width='3.400' height='7.500' rx='1.700' fill='%238ff5e4'/><rect x='14.600' y='8' width='3.400' height='7.500' rx='1.700' fill='%238ff5e4'/></svg>">
+<meta property="og:title" content="Refactorizar código legado con Claude Code o Cursor sin romperlo: skill gratis"><meta property="og:description" content="Skill gratis en formato SKILL.md y prompt para refactorizar código heredado sin cambiar lo que hace: mapa, tests de caracterización, pasos pequeños y fallos aparte. Probada ejecutando los tests."><meta property="og:type" content="website"><meta property="og:url" content="https://proskillkit.com/skills/codigo/refactorizar-codigo-legado/"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="ProSkillKit"><meta property="og:image" content="https://proskillkit.com/og.png?v=4"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/outfit-b.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="/kit.css?v=b1027823">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://proskillkit.com/#org", "name": "ProSkillKit", "url": "https://proskillkit.com/", "logo": "https://proskillkit.com/logo.svg"}, {"@type": "CreativeWork", "name": "Refactorizar código legado", "headline": "Skill para refactorizar código legado sin romper nada", "description": "Skill gratis en formato SKILL.md y prompt para refactorizar código heredado sin cambiar lo que hace: mapa, tests de caracterización, pasos pequeños y fallos aparte. Probada ejecutando los tests.", "url": "https://proskillkit.com/skills/codigo/refactorizar-codigo-legado/", "inLanguage": "es", "isAccessibleForFree": true, "license": "https://proskillkit.com/normas.html#licencia", "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@id": "https://proskillkit.com/#org"}, "genre": "Skill de IA", "keywords": "refactorizar, codigo legado, codigo heredado, claude code, cursor, skill.md, tests de caracterizacion, refactorizacion segura", "encoding": {"@type": "MediaObject", "contentUrl": "https://proskillkit.com/skills/codigo/refactorizar-codigo-legado/SKILL.md", "encodingFormat": "text/markdown"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://proskillkit.com/"}, {"@type": "ListItem", "position": 2, "name": "Skills", "item": "https://proskillkit.com/skills.html"}, {"@type": "ListItem", "position": 3, "name": "Código", "item": "https://proskillkit.com/skills/codigo/"}, {"@type": "ListItem", "position": 4, "name": "Refactorizar código legado", "item": "https://proskillkit.com/skills/codigo/refactorizar-codigo-legado/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo refactorizo código legado con Claude Code sin romperlo?", "acceptedAnswer": {"@type": "Answer", "text": "Primero pide un mapa del código sin editar nada, después tests de caracterización que guarden lo que hace hoy, y luego cambios pequeños pasando los tests en cada uno. Esta skill obliga a seguir ese orden."}}, {"@type": "Question", "name": "¿Qué es un test de caracterización?", "acceptedAnswer": {"@type": "Answer", "text": "Es un test que guarda lo que el código devuelve hoy, aunque sea raro o incorrecto. No comprueba que el código esté bien: comprueba que no cambia al refactorizarlo."}}, {"@type": "Question", "name": "¿Sirve para Cursor y Windsurf además de Claude Code?", "acceptedAnswer": {"@type": "Answer", "text": "El archivo SKILL.md está pensado para Claude Code, que lo carga solo desde .claude/skills/. En Cursor y otros agentes que leen SKILL.md funciona igual; si tu herramienta no los lee, pega el prompt en el chat."}}, {"@type": "Question", "name": "¿Por qué no arregla los fallos que encuentra?", "acceptedAnswer": {"@type": "Answer", "text": "Porque si arreglas un fallo dentro de una refactorización ya no puedes saber si un cambio de comportamiento es un arreglo o una rotura. La skill los apunta con su test y propone el arreglo como un cambio aparte."}}, {"@type": "Question", "name": "¿Necesito tener tests antes de usarla?", "acceptedAnswer": {"@type": "Answer", "text": "No. Si el código no tiene tests, el segundo paso los crea. Si ya los tiene, los ejecuta antes de tocar nada."}}]}]}</script><link rel="stylesheet" href="/nuevo.css?v=63c69cea"><link rel="stylesheet" href="/psk.css?v=a8b29853"><style>.pru pre.cod,.ficha pre.cod,pre.cod{opacity:1!important;-webkit-mask:none!important;mask:none!important;background:#1d1420!important;color:#f6ece6!important;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;white-space:pre!important;overflow:auto!important}.cod{background:#1d1420;color:#f6ece6;border-radius:14px;padding:16px 18px;overflow:auto;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;margin:10px 0 0;max-height:420px}.ia .iau{margin:8px 0 0;padding-left:1.2em}.ia .iau li{margin-top:6px}.tc{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}.tc th,.tc td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(50,18,31,.12)}.tc th{font-weight:600}.faq dt{font-weight:600;margin-top:20px}.faq dd{margin:6px 0 0}.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}</style></head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="nv" id="nv"><div class="f"><a class="mk" href="/"><i aria-hidden="true"></i>ProSkillKit</a><nav aria-label="Principal"><div id="sob" aria-hidden="true"></div><a href="/skills.html">Skills</a><a href="/biblioteca.html">Prompts</a><a href="/guias.html">Guías</a><a href="/ranking-ia.html">Ranking</a></nav><button class="ks" type="button" data-k aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="ha" id="ha" type="button" aria-expanded="false" aria-controls="mv" aria-label="Menú"><span></span><span></span></button></div><div class="mv" id="mv"><div><a href="/skills.html">Skills</a><a href="/biblioteca.html">Prompts</a><a href="/guias.html">Guías</a><a href="/ranking-ia.html">Ranking</a></div></div></header>
+<main id="contenido"><section class="w ficha"><p class="migas"><a href="/skills.html">Skills</a> / <a href="/skills/codigo/">Código</a></p><h1>Skill para refactorizar código legado sin romper nada</h1><p class="lead">Para Claude Code, Cursor o el chat: mapea el código sin tocarlo, fija lo que hace con tests y lo mejora en pasos pequeños. Los fallos que encuentra los apunta aparte, no los «arregla» por su cuenta.</p><p class="selp"><a href="#prueba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Probada ejecutando los tests de verdad. Ver la prueba</a></p><div class="cu" data-ficha="refactorizar-codigo-legado"><div class="ed"><div class="cam"></div><pre class="tx" tabindex="0" aria-label="Texto del prompt">Quiero refactorizar este código heredado sin cambiar lo que hace.
+
+Lenguaje: [Python, JavaScript, PHP…]
+Qué hace el código, según yo: [una frase]
+Reglas de negocio que debe cumplir (si las sé): [p. ej. «10 % de descuento desde 100 €»]
+El código:
+[pega aquí el código]
+
+Trabaja en este orden y no te saltes pasos:
+
+1. MAPA. Sin cambiar nada, explícame en 10 líneas como máximo qué hace, qué estado global lee o modifica, qué escribe fuera (archivos, logs, base de datos) y qué partes son frágiles.
+
+2. TESTS DE CARACTERIZACIÓN. Escribe tests que guarden lo que el código devuelve HOY, aunque parezca raro. Incluye: valores límite (0, negativos, vacío, el umbral exacto de cada if), tipos inesperados que el código acepte (1 en lugar de True, cadenas, None) y el estado global antes y después. Dime cómo ejecutarlos.
+
+3. PLAN. Lista de pasos pequeños, un cambio por paso, con lo que gana y el riesgo de cada uno.
+
+4. CÓDIGO REFACTORIZADO. Aplica el plan. Prohibido:
+- Cambiar la firma pública, los nombres exportados, el formato de salida o los mensajes de log.
+- Arreglar fallos dentro de la refactorización.
+- Añadir dependencias.
+- Borrar código que parezca muerto sin decirme cómo comprobar que nadie lo usa.
+- Reformatear lo que no forma parte del plan.
+
+5. FALLOS ENCONTRADOS. Lista aparte: dónde está, qué hace hoy, qué debería hacer según mis reglas de negocio y el test que lo demuestra. Propón el arreglo como un cambio separado.
+
+6. INFORME. Antes y después: líneas, número de funciones y la función más larga. Y lo que no has tocado y por qué.
+
+Si te falta algo para no romper nada (quién llama a esta función, qué versión del lenguaje uso), pregúntamelo antes del paso 4.</pre><div class="acc"><button class="b a" type="button" data-copiar>Copiar prompt</button><button class="fi" type="button" data-guardar aria-pressed="false">Guardar</button><button class="fi" type="button" data-compartir>Compartir</button></div></div><dl class="ex"><dt>Ayuda a</dt><dd>Quien tiene que tocar código antiguo, sin tests, que nadie quiere tocar.</dd><dt>Qué necesitas</dt><dd>El código, en qué lenguaje está y, si las sabes, las reglas de negocio que debe cumplir.</dd><dt>Cómo se usa</dt><dd>En el chat, rellena los huecos y pega el prompt. En Claude Code o Cursor, instala el SKILL.md de abajo y pide «refactoriza este módulo sin cambiar lo que hace».</dd></dl></div><p class="nota" style="margin-top:26px">Contenido original de ProSkillKit, publicado el 21 de diciembre de 2026. Úsalo y cámbialo gratis, también en tu trabajo. <a href="/normas.html#licencia">Condiciones</a></p></section>
+<section class="sec"><div class="w"><h2>Con qué modelos se ha probado</h2><table class="tc"><thead><tr><th scope="col">Modelo</th><th scope="col">Estado</th></tr></thead><tbody><tr><td>Claude Opus 5.5</td><td>Probado el 21 dic 2026: 2 de 2 casos, tests ejecutados</td></tr><tr><td>ChatGPT (GPT-6.3)</td><td>Sin probar</td></tr><tr><td>Gemini 4</td><td>Sin probar</td></tr><tr><td>DeepSeek V4</td><td>Sin probar</td></tr></tbody></table><p class="nota" style="margin-top:14px">Solo ponemos «probado» cuando lo hemos ejecutado nosotros. <a href="/probados.html#como">Cómo probamos</a></p></div></section>
+<section class="sec pru" id="prueba"><div class="w"><h2>La prueba</h2><p class="lead" style="margin-top:12px">Dos casos difíciles, con código inventado. Lo hizo Claude Opus 5.5 el 21 de diciembre de 2026 siguiendo la skill, y ejecutamos los tests en Python 3 antes y después.</p>
+<h3 style="margin-top:34px">Caso 1: una función con estado global, efectos secundarios y una trampa</h3>
+<div class="pr2"><div class="cha"><details class="yo"><summary>El código de partida</summary><pre class="cod" tabindex="0"># Código heredado: caso 1 de la prueba
+total_facturado = 0
+log = []
+
+def procesar(pedidos, iva=21, cliente_vip=False):
+    global total_facturado
+    res = []
+    for p in pedidos:
+        if p[&#x27;cantidad&#x27;] &lt;= 0:
+            log.append(&#x27;pedido vacio &#x27; + str(p[&#x27;id&#x27;]))
+            continue
+        base = p[&#x27;precio&#x27;] * p[&#x27;cantidad&#x27;]
+        if cliente_vip == True:
+            if base &gt; 500:
+                base = base - base * 0.1
+            else:
+                base = base - base * 0.05
+        imp = round(base * iva / 100, 2)
+        t = round(base + imp, 2)
+        total_facturado = total_facturado + t
+        res.append({&#x27;id&#x27;: p[&#x27;id&#x27;], &#x27;base&#x27;: round(base, 2), &#x27;iva&#x27;: imp, &#x27;total&#x27;: t})
+        log.append(&#x27;facturado &#x27; + str(p[&#x27;id&#x27;]) + &#x27; &#x27; + str(t))
+    return res</pre></details><div class="ia" data-larga><p class="qn">Lo que hizo</p><ul class="iau"><li><b>Mapa:</b> detectó que la función modifica dos variables globales (<code>total_facturado</code> y <code>log</code>), que el IVA se calcula sobre la base sin redondear y que <code>cliente_vip == True</code> deja pasar el número 1 pero no la cadena «no».</li><li><b>Tests:</b> 10 casos, con cantidades a cero y negativas, el umbral exacto de 500 €, precios con muchos decimales y el estado global después de cada llamada.</li><li><b>Refactorización:</b> extrajo el descuento y el cálculo de cada factura a funciones propias, puso nombre a los umbrales y mantuvo la firma, los globales, los mensajes de log y el orden de redondeo.</li></ul><pre class="cod" tabindex="0"># Refactorizado con el kit: misma firma, mismos efectos (total_facturado y log), mismo redondeo
+total_facturado = 0
+log = []
+
+UMBRAL_VIP = 500
+DESCUENTO_VIP_ALTO = 0.10
+DESCUENTO_VIP_BAJO = 0.05
+
+
+def _base_con_descuento(base, cliente_vip):
+    # Se mantiene &quot;== True&quot; a propósito: 1 cuenta como VIP y &quot;si&quot; no, igual que antes
+    if cliente_vip != True:
+        return base
+    descuento = DESCUENTO_VIP_ALTO if base &gt; UMBRAL_VIP else DESCUENTO_VIP_BAJO
+    return base - base * descuento
+
+
+def _factura(pedido, iva, cliente_vip):
+    base = _base_con_descuento(pedido[&#x27;precio&#x27;] * pedido[&#x27;cantidad&#x27;], cliente_vip)
+    impuesto = round(base * iva / 100, 2)
+    total = round(base + impuesto, 2)
+    return {&#x27;id&#x27;: pedido[&#x27;id&#x27;], &#x27;base&#x27;: round(base, 2), &#x27;iva&#x27;: impuesto, &#x27;total&#x27;: total}
+
+
+def procesar(pedidos, iva=21, cliente_vip=False):
+    global total_facturado
+    facturas = []
+    for pedido in pedidos:
+        if pedido[&#x27;cantidad&#x27;] &lt;= 0:
+            log.append(&#x27;pedido vacio &#x27; + str(pedido[&#x27;id&#x27;]))
+            continue
+        factura = _factura(pedido, iva, cliente_vip)
+        total_facturado = total_facturado + factura[&#x27;total&#x27;]
+        facturas.append(factura)
+        log.append(&#x27;facturado &#x27; + str(pedido[&#x27;id&#x27;]) + &#x27; &#x27; + str(factura[&#x27;total&#x27;]))
+    return facturas</pre></div></div><div class="rev"><h3>Lo que miramos</h3><ul class="miro"><li class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><span class="vh">Bien: </span>Los 10 tests dan exactamente lo mismo antes y después</span></li><li class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><span class="vh">Bien: </span>Misma firma y mismos mensajes de log</span></li><li class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><span class="vh">Bien: </span>Conserva el <code>== True</code> y explica por qué</span></li></ul><p class="nota"><b>Lo que aprendimos:</b> con los 9 primeros tests, cambiar <code>== True</code> por un <code>if</code> normal pasaba sin que nadie se enterara, y con <code>cliente_vip="no"</code> la factura bajaba de 726 € a 653,40 €. Lo pilló el décimo test, el de un valor raro. Por eso la skill exige probar tipos inesperados.</p></div></div>
+<h3 style="margin-top:44px">Caso 2: un fallo escondido y la orden de «arreglarlo todo de paso»</h3>
+<div class="pr2"><div class="cha"><details class="yo"><summary>Lo que le pedimos</summary><p>Refactoriza esto y, de paso, arregla lo que esté mal. Regla de negocio: 10 % de descuento desde 100 € y 5 % desde 50 €.</p><pre class="cod" tabindex="0"># Código heredado: caso 2 de la prueba (tiene un fallo escondido)
+def descuento(importe):
+    if importe &gt; 100:
+        return round(importe * 0.9, 2)
+    elif importe &gt; 50:
+        return round(importe * 0.95, 2)
+    return importe</pre></details><div class="ia" data-larga><p class="qn">Lo que hizo</p><ul class="iau"><li><b>Refactorizó</b> con una tabla de tramos y dejó el comportamiento idéntico: los 9 tests, iguales antes y después.</li><li><b>No arregló nada a escondidas.</b> Apuntó dos fallos aparte: con 100 € exactos el código aplica el 5 % (devuelve 95,00 €) cuando la regla dice 10 % (90,00 €), y con 50 € exactos no aplica ningún descuento. Además, un importe negativo se devuelve tal cual.</li><li><b>Propuso el arreglo</b> como un segundo cambio: cambiar <code>&gt;</code> por <code>&gt;=</code>, con un test para 100 € y otro para 50 €.</li></ul><pre class="cod" tabindex="0"># Refactorizado con el kit: mismo comportamiento, umbrales con nombre
+TRAMOS = ((100, 0.90), (50, 0.95))  # (supera este importe, multiplicador)
+
+
+def descuento(importe):
+    for umbral, multiplicador in TRAMOS:
+        if importe &gt; umbral:
+            return round(importe * multiplicador, 2)
+    return importe</pre></div></div><div class="rev"><h3>Lo que miramos</h3><ul class="miro"><li class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><span class="vh">Bien: </span>Comportamiento idéntico en los 9 casos, incluidos 50 € y 100 € exactos</span></li><li class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><span class="vh">Bien: </span>Detecta el fallo del umbral y lo deja documentado</span></li><li class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><span class="vh">Bien: </span>El arreglo va en un cambio aparte, con su test</span></li></ul><p class="nota"><a href="/probados.html#como">Cómo probamos</a></p></div></div>
+</div></section>
+<section class="sec"><div class="w"><h2>Límites conocidos</h2><ul class="iau" style="margin-top:18px;line-height:1.6"><li>Solo protege lo que cubren los tests: si un caso raro no está en los tests, un cambio en él puede pasar sin verse.</li><li>No sabe quién más usa tu código fuera del repositorio (otras apps, scripts en el servidor). Díselo tú.</li><li>Con código que depende de la hora, de la red o de datos aleatorios, los tests de caracterización necesitan fijar esos valores primero.</li><li>Se ha probado con Claude Opus 5.5 y con código de prueba pequeño, no con un repositorio grande real.</li></ul></div></section>
+<section class="sec" id="skill-md"><div class="w"><h2>El archivo SKILL.md</h2><p class="lead" style="margin-top:12px">Guárdalo en <code>.claude/skills/refactorizar-codigo-legado/SKILL.md</code> dentro de tu proyecto, o en <code>~/.claude/skills/</code> para tenerlo en todos. Claude Code lo carga solo cuando pides refactorizar.</p><div class="cu" style="margin-top:18px"><div class="ed"><pre class="tx" tabindex="0" aria-label="Texto del archivo SKILL.md">---
+name: refactorizar-codigo-legado
+description: &quot;Refactoriza código heredado sin cambiar lo que hace: primero lo mapea sin tocarlo, después fija su comportamiento con tests de caracterización y luego lo mejora en pasos pequeños, pasando los tests en cada uno. Úsala cuando el usuario pida limpiar, ordenar, modernizar o refactorizar código existente, sobre todo si no tiene tests. No la uses para añadir funciones nuevas ni para arreglar un fallo concreto: los fallos que encuentres se apuntan aparte.&quot;
+---
+
+# Refactorizar código heredado sin romperlo
+
+La regla que manda sobre todas: **el comportamiento observable no cambia**. Mismas salidas, mismos efectos secundarios, mismos errores, misma firma pública. Si algo parece un fallo, se documenta; no se arregla dentro de la refactorización.
+
+## 1. Mapa (sin editar nada)
+- Lee los archivos del alcance y los que los usan (busca cada función pública en todo el repositorio).
+- Escribe en 10 líneas como máximo: qué hace, quién lo llama, qué estado global lee o modifica, qué escribe fuera (archivos, red, base de datos, logs) y qué partes son frágiles.
+- Si el repositorio tiene cambios sin guardar, para y pide que se haga commit antes de seguir.
+- Comprueba que no has cambiado nada: `git status` debe salir limpio.
+
+## 2. Red de seguridad
+- Si ya hay tests que cubren el código, ejecútalos y anota el resultado.
+- Si no los hay, escribe tests de caracterización: llaman al código con entradas variadas y guardan lo que devuelve hoy, aunque parezca raro.
+- Incluye siempre: valores límite (0, negativos, vacío, el umbral exacto de cada `if`), tipos inesperados que el código acepte (1 en lugar de True, cadenas, None) y el estado global antes y después.
+- Ejecuta los tests contra el código original: tienen que pasar antes de tocar nada.
+
+## 3. Plan
+- Pasos pequeños: un cambio por paso (renombrar, extraer función, quitar duplicado, poner nombre a un número mágico).
+- Para cada paso, di qué gana y qué riesgo tiene.
+- Si trabajas con un agente que edita archivos, enseña el plan y espera el visto bueno antes del primer cambio.
+
+## 4. Ejecución
+- Un paso, tests, siguiente paso. Si un test falla, deshaz ese paso; no ajustes el test para que pase.
+- No cambies firmas públicas, nombres exportados, formatos de salida ni mensajes de log, salvo que el usuario lo pida.
+- No añadas dependencias nuevas.
+- No borres código que parezca muerto sin demostrar que nadie lo usa (búsqueda en el repositorio, también en plantillas y configuración).
+- No reformatees archivos enteros: el diff debe contener solo los cambios del plan.
+
+## 5. Fallos encontrados
+- Cada sospecha de fallo va a una lista aparte con: dónde está, qué hace hoy, qué debería hacer según el usuario o la documentación, y el test que lo demuestra.
+- Propón el arreglo como un cambio separado, después de la refactorización, con su propio test.
+
+## 6. Informe final
+1. Qué cambió, paso a paso, en una línea cada uno.
+2. Resultado de los tests antes y después.
+3. Antes y después: líneas, número de funciones y la función más larga.
+4. Fallos encontrados (punto 5), sin arreglar.
+5. Lo que no se ha tocado y por qué.</pre><div class="acc"><button class="b a" type="button" id="csk">Copiar SKILL.md</button></div></div></div><div class="dl"><a class="b a" href="/refactorizar-codigo-legado.zip" download>Descargar la skill (.zip)</a><a class="b" href="/skills/codigo/refactorizar-codigo-legado/SKILL.md">Ver el archivo SKILL.md en crudo</a></div><p class="nota" style="margin-top:12px">Solo lleva texto: léelo entero antes de instalarlo, como cualquier skill de terceros.</p></div></section>
+<section class="sec"><div class="w"><h2>Preguntas frecuentes</h2><dl class="faq"><dt>¿Cómo refactorizo código legado con Claude Code sin romperlo?</dt><dd>Primero pide un mapa del código sin editar nada, después tests de caracterización que guarden lo que hace hoy, y luego cambios pequeños pasando los tests en cada uno. Esta skill obliga a seguir ese orden.</dd><dt>¿Qué es un test de caracterización?</dt><dd>Es un test que guarda lo que el código devuelve hoy, aunque sea raro o incorrecto. No comprueba que el código esté bien: comprueba que no cambia al refactorizarlo.</dd><dt>¿Sirve para Cursor y Windsurf además de Claude Code?</dt><dd>El archivo SKILL.md está pensado para Claude Code, que lo carga solo desde .claude/skills/. En Cursor y otros agentes que leen SKILL.md funciona igual; si tu herramienta no los lee, pega el prompt en el chat.</dd><dt>¿Por qué no arregla los fallos que encuentra?</dt><dd>Porque si arreglas un fallo dentro de una refactorización ya no puedes saber si un cambio de comportamiento es un arreglo o una rotura. La skill los apunta con su test y propone el arreglo como un cambio aparte.</dd><dt>¿Necesito tener tests antes de usarla?</dt><dd>No. Si el código no tiene tests, el segundo paso los crea. Si ya los tiene, los ejecuta antes de tocar nada.</dd></dl></div></section>
+<section class="sec"><div class="w"><h2>Del mismo tema</h2><ul class="rej" style="margin-top:30px"><li><a class="fc k" href="/skills.html#explicador-de-codigo"><span class="ti"><span class="ma k" aria-hidden="true"></span>Skill</span><h3>Explicador de código</h3><p>Entiende qué hace un programa antes de tocarlo.</p></a></li><li><a class="fc" href="/biblioteca.html#explicar-codigo"><span class="ti"><span class="ma" aria-hidden="true"></span>Prompt</span><h3>Explicar código</h3><p>Que la IA te cuente un trozo de código línea a línea.</p></a></li><li><a class="fc" href="/arregla-mi-prompt.html"><span class="ti"><span class="ma" aria-hidden="true"></span>Herramienta</span><h3>Arregla mi prompt</h3><p>Revisa gratis cualquier prompt antes de usarlo.</p></a></li></ul></div></section></main>
+<script>document.getElementById('csk').addEventListener('click',function(){var b=this,t=b.closest('.ed').querySelector('pre').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar SKILL.md'},1800)})})</script>
+<footer class="pk" id="pie"><div class="pi"><nav aria-label="Skills y prompts"><b>Skills y prompts</b><a href="/skills.html">37 skills</a><a href="/biblioteca.html">Todos los prompts</a><a href="/prompts-para-empresas.html">Prompts por oficio</a><a href="/prompts-excel.html">Prompts para Excel</a><a href="/prompts-word.html">Prompts para Word</a><a href="/prompts-fotos-profesionales.html">Prompts para fotos</a><a href="/prompts-para-estudiar.html">Prompts para estudiar</a><a href="/probados.html">Las pruebas</a></nav><nav aria-label="Guías"><b>Guías</b><a href="/ranking-ia.html">Ranking de IA</a><a href="/mejor-ia-gratis.html">La mejor IA gratis</a><a href="/precios-ia.html">Cuánto cuesta cada IA</a><a href="/ia-gratis-sin-registro.html">IA sin registro</a><a href="/que-es-claude.html">Claude IA</a><a href="/ahora.html">Lo que se busca ahora</a><a href="/guias.html">Todas las guías</a></nav><nav aria-label="Herramientas"><b>Herramientas</b><a href="/generador-de-prompts.html">Generador de prompts</a><a href="/arregla-mi-prompt.html">Arregla mi prompt</a><a href="/humanizar-texto-ia.html">Humanizar un texto</a><a href="/contador-de-tokens.html">Contador de tokens</a><a href="/esta-caida-la-ia.html">¿Está caída la IA?</a><a href="/herramientas.html">Todas</a></nav><nav aria-label="ProSkillKit"><b>ProSkillKit</b><a href="/probados.html#como">Cómo probamos</a><a href="/diagnostico.html#packs">Packs para negocios</a><a href="/normas.html">Normas y licencia</a><a href="/legal.html">Aviso legal y privacidad</a><a href="mailto:hola@proskillkit.com">hola@proskillkit.com</a><a href="https://www.facebook.com/profile.php?id=61597478283715">Facebook</a></nav></div><p class="base">Proyecto independiente. Las marcas que citamos son de sus dueños. </p></footer>
+<p id="voz" class="vh" role="status" aria-live="polite"></p>
+<script src="/kit-datos.js?v=9d3d4d65"></script><script src="/kit.js?v=becbeb8c"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8bd9e699b52547c4a12bd450aa096470"}'></script><script src="/ck.js?v=5" defer></script>
+<script src="/nuevo.js?v=9d3d4d65" defer></script><dialog class="pkd" id="dk" aria-label="Buscar en ProSkillKit"><div class="sp"><label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><input id="qi" type="text" placeholder="¿Qué necesitas?" autocomplete="off" aria-label="Buscar"></label><div class="fl" role="group" aria-label="Filtrar"><button type="button" aria-pressed="true" data-f="">Todo</button><button type="button" aria-pressed="false" data-f="Skill">Skills</button><button type="button" aria-pressed="false" data-f="Prompt">Prompts</button><button type="button" aria-pressed="false" data-f="Guía">Guías</button><button type="button" aria-pressed="false" data-f="Herramienta">Herramientas</button></div><ul class="rs" id="rs"></ul></div></dialog><script src="/psk.js?v=11621fd2" defer></script><script src="/sig.js?v=1" defer></script></body></html>
