@@ -1,3 +1,9 @@
+/* Medición anónima: sin cookies, sin guardar nada y sin datos de la persona. Solo suma en el recuento agregado de Cloudflare. */
+(function(){var D=document,ya={},t=0;
+function m(n){if(ya[n]||!D.body)return;ya[n]=1;var f=D.createElement('iframe');f.src='/m-'+n+'.html';f.title='Recuento';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.style.cssText='position:fixed;left:-9px;top:0;width:1px;height:1px;border:0;opacity:0;pointer-events:none';D.body.appendChild(f)}
+window.__m=m;if(window.top!==window)return;
+setInterval(function(){if(D.visibilityState!=='visible')return;t++;if(t===30)m('30s');if(t===120)m('2min')},1000);
+})();
 /* Aviso de cookies + Google Analytics 4 (solo tras aceptar) + eventos de conversión */
 (function(){
   var GA='G-F0674QJ61M', KEY='ck_consent', d=document, ok=null;
@@ -11,7 +17,7 @@
     gtag('config',GA,{anonymize_ip:true});
     var s=d.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+GA; d.head.appendChild(s);
   }
-  function ev(name,params){ if(loaded&&window.gtag) gtag('event',name,params||{}); }
+  function ev(name,params){ if(loaded&&window.gtag) gtag('event',name,params||{}); if(window.__m) __m(/^copiar|descarga/.test(name)?'copia':/payhip/.test(name)?'compra':'uso'); }
   window.__ev=ev;
   function save(v){ try{localStorage.setItem(KEY,v);}catch(e){} ok=v; if(v==='1') load(); hide(); }
   var bar;
