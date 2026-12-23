@@ -3,6 +3,11 @@
 > Prompts y skills de IA en español de España, gratis y sin registro, con guías para elegir IA. Los prompts marcados como probados enseñan la respuesta real de la IA.
 
 ## Guías
+- [ChatGPT no funciona: qué hacer](https://proskillkit.com/chatgpt-no-funciona.html): ChatGPT no carga, no responde o no te deja entrar. Busca tu mensaje de error, haz el arreglo que toca y comprueba si es una caída general.
+- [ChatGPT no me deja subir archivos](https://proskillkit.com/chatgpt-no-deja-subir-archivos.html): Por qué ChatGPT no te deja subir un PDF, una foto o un Excel: límites por plan, tamaños máximos y siete arreglos en orden, de más a menos probable.
+- [Gemini no funciona: qué hacer](https://proskillkit.com/gemini-no-funciona.html): Gemini no responde, no genera imágenes, no sube archivos o no te deja apagar el móvil. Qué pasa en cada caso y cómo arreglarlo.
+- [Claude Design: qué es y cómo usarlo](https://proskillkit.com/claude-design.html): Claude Design está en todos los planes, también en el gratis. Dónde se abre, qué exporta, cuánto gasta y cinco prompts en español para copiar.
+- [Claude Cowork: qué es y si es gratis](https://proskillkit.com/claude-cowork.html): Claude Cowork no es gratis: pide un plan de pago. Qué hace, en qué sistemas funciona, en qué se diferencia del chat y seis encargos para copiar.
 - [Ranking de IA 2026](https://proskillkit.com/ranking-ia.html): Claude, ChatGPT, Gemini, DeepSeek, Grok, Muse, Perplexity, Mistral, Midjourney y ElevenLabs: qué hace mejor cada una y para quién es.
 - [Las mejores IA gratis](https://proskillkit.com/mejor-ia-gratis.html): ChatGPT, Claude, Gemini, DeepSeek y Muse gratis: qué modelo te dan, dónde se cortan y cuál elegir para estudiar, crear imágenes o trabajar.
 - [IA gratis sin registro](https://proskillkit.com/ia-gratis-sin-registro.html): ChatGPT y Gemini se pueden usar gratis en español sin registrarse. Claude y Copilot piden cuenta. Qué puedes hacer en cada una y qué pierdes.
@@ -19,10 +24,26 @@
 - [Uso de la IA en España: estadísticas 2026](https://proskillkit.com/uso-ia-espana.html): Cuántas personas usan la IA en España, cuál prefieren, cuántas pagan y cuánto ha crecido cada una. Datos de GfK DAM, CNMC e IAB Spain.
 
 ## Prompts y skills
-- [Prompts para ChatGPT, Claude y Gemini](https://proskillkit.com/biblioteca.html): 40 prompts gratis en español para copiar y pegar en ChatGPT, Claude o Gemini: trabajo, estudios, clientes, marketing y Excel. 20, ya probados.
-- [Skills de Claude en español](https://proskillkit.com/skills.html): 33 skills de IA en español, gratis y sin registro: correo, clientes, estudio, Excel y una para cada oficio. Puedes leerlas antes de instalarlas.
+- [Prompt para mejorar la calidad de una imagen](https://proskillkit.com/prompt-mejorar-calidad-imagen.html): Seis prompts para mejorar una foto borrosa, oscura o pixelada en ChatGPT y Gemini sin que te cambie la cara. Y cuándo no usar una IA de chat.
+- [Prompt para restaurar fotos antiguas](https://proskillkit.com/prompt-restaurar-fotos-antiguas.html): Prompts para restaurar una foto antigua, colorearla y arreglar roturas sin inventar la cara. Con el orden que mejor funciona y cómo digitalizarla.
+- [Prompt para que la IA no te cambie la cara](https://proskillkit.com/prompt-no-cambiar-la-cara.html): La frase que hay que añadir para que ChatGPT o Gemini no te cambien la cara, qué hacer si ya ha pasado y por qué ocurre. Para copiar.
+- [Prompt para una foto de LinkedIn](https://proskillkit.com/prompt-foto-linkedin.html): Cinco prompts para convertir un selfie en una foto de LinkedIn creíble, según tu trabajo. Con qué ropa, qué fondo y qué detalles delatan a la IA.
+- [Prompt para juntar dos personas en una foto](https://proskillkit.com/prompt-juntar-personas-en-una-foto.html): Prompts para juntar dos o más personas de fotos distintas en una sola imagen, en pareja o en familia, sin que cambien las caras ni las estaturas.
+- [Prompt para hacer una caricatura de tu foto](https://proskillkit.com/prompt-caricatura.html): Seis prompts para convertir tu foto en caricatura: de trabajo, exagerada, en pareja, de despedida o para tazas. Con estilos propios, sin copiar a nadie.
+- [Prompt para crear un logo](https://proskillkit.com/prompt-logo.html): Prompts para diseñar un logo minimalista, de iniciales o en 3D, pasarlo a vectorial con Claude y comprobar que sirve antes de usarlo.
+- [Prompts para oposiciones](https://proskillkit.com/prompts-oposiciones.html): Nueve prompts para preparar oposiciones con ChatGPT, Claude o Gemini: test sobre tu temario, esquemas, supuestos prácticos y plan de repaso.
+- [Prompts para el TFG](https://proskillkit.com/prompts-tfg.html): Diez prompts para tu TFG: acotar el tema, buscar huecos, ordenar la bibliografía, corregir estilo y ensayar la defensa. La IA revisa, tú escribes.
+- [Prompts para NotebookLM](https://proskillkit.com/prompts-notebooklm.html): Nueve prompts para NotebookLM, ahora Gemini Notebook: estudiar, comparar documentos, personalizar el audio y las tarjetas. Con los límites del plan gratis.
+- [Prompts para aprender inglés con IA](https://proskillkit.com/prompts-aprender-ingles.html): Diez prompts para aprender inglés: hablar en voz alta, phrasal verbs, corregir tus errores, preparar el B2 o el C1 y un plan de 15 minutos al día.
+- [Prompts para estudiar física](https://proskillkit.com/estudiar-fisica.html): Ocho prompts para física: plantear el problema, dibujar las fuerzas, vigilar las unidades y preparar la PAU sin que la IA te dé la solución.
+- [Prompts para SQL](https://proskillkit.com/prompts-sql-consultas.html): Siete prompts para SQL con ChatGPT o Claude y una prueba real: la consulta que parecía buena y se dejaba fuera a la mejor clienta.
+- [Crear una web de portafolio con IA](https://proskillkit.com/crear-web-portafolio.html): Cuatro prompts para hacer tu web de portafolio con Claude o ChatGPT, en un solo archivo HTML, y cómo publicarla gratis. Sin saber programar.
+- [Prompts para Power BI](https://proskillkit.com/prompts-power-bi.html): Siete prompts para Power BI: escribir medidas DAX, arreglar totales que no cuadran, ordenar el modelo y limpiar en Power Query.
+- [Las mejores skills de Claude, según lo que haces](https://proskillkit.com/mejores-skills-claude.html): Qué skills de Claude instalar para diseño web, vídeo, Instagram, presentaciones, Excel, estudiar o gastar menos tokens. En español y gratis.
+- [Prompts para ChatGPT, Claude y Gemini](https://proskillkit.com/biblioteca.html): 50 prompts gratis en español para copiar y pegar en ChatGPT, Claude o Gemini: trabajo, estudios, clientes, marketing y Excel. 30, ya probados.
+- [Skills de Claude en español](https://proskillkit.com/skills.html): 43 skills de IA en español, gratis y sin registro: correo, clientes, estudio, Excel y una para cada oficio. Puedes leerlas antes de instalarlas.
 - [50 prompts probados. 11 fallos.](https://proskillkit.com/probados.html): 50 prompts probados en Claude o ChatGPT. 11 fallaron. Lee la respuesta, el error y el arreglo antes de copiarlos.
-- [Prompts para empresas y autónomos](https://proskillkit.com/prompts-para-empresas.html): Prompts en español para 25 oficios: fontaneros, electricistas, peluquerías, asesorías y más. Cada oficio, con al menos una prueba publicada.
+- [Prompts para empresas y autónomos](https://proskillkit.com/prompts-para-empresas.html): Prompts en español para 40 oficios: fontaneros, electricistas, peluquerías, asesorías y más. 25 de ellos, con una prueba publicada.
 - [Prompts para Excel](https://proskillkit.com/prompts-excel.html): Ocho prompts para Excel en español: pedir una fórmula, limpiar datos, entender un #N/D, tablas dinámicas, macros y gráficos.
 - [Prompts para fotos profesionales con ChatGPT y Gemini](https://proskillkit.com/prompts-fotos-profesionales.html): Doce prompts en español para copiar y pegar: foto de perfil, LinkedIn, pareja, familia, blanco y negro, mascotas y producto, en ChatGPT o Gemini.
 - [Prompts para estudiar con ChatGPT, Claude y Gemini](https://proskillkit.com/prompts-para-estudiar.html): Diez prompts para estudiar en español: entender un tema, preguntas tipo test, resumir apuntes, inglés, matemáticas y trabajos académicos. Para copiar.
@@ -37,3 +58,47 @@
 - [Humanizar un texto de IA](https://proskillkit.com/humanizar-texto-ia.html): Pega un texto y te señalamos las frases hechas de la IA, una por una, con qué poner en su lugar. Gratis, sin registro ni límite.
 - [Contador de tokens](https://proskillkit.com/contador-de-tokens.html): Pega un texto y mira cuántos tokens, palabras y caracteres tiene, cuánto se tarda en leer y si cabe en X, Instagram o Google.
 - [¿Qué IA me conviene?](https://proskillkit.com/que-ia-me-conviene.html): ChatGPT, Claude, Gemini, Muse o Grok Bot: responde a cinco preguntas y te decimos cuál te conviene, con su precio en euros y lo que da gratis.
+
+## Skills de Claude, una a una
+- [De GPT a skill de Claude](https://proskillkit.com/skill-de-gpt-a-skill.html): Convierte un GPT personalizado retirado en una skill de Claude lista para instalar.
+- [Detector de estafas](https://proskillkit.com/skill-detector-de-estafas.html): Revisa SMS, WhatsApp y correos sospechosos y dice qué hacer sin pulsar nada.
+- [Letra pequeña](https://proskillkit.com/skill-letra-pequena.html): Lee contratos de consumo y te dice qué firmas, cuánto cuesta de verdad y qué preguntar.
+- [Correo profesional](https://proskillkit.com/skill-correo-profesional.html): Escribe y contesta correos de trabajo con el tono adecuado y un asunto claro.
+- [Resumen de reunión](https://proskillkit.com/skill-resumen-reunion.html): Convierte notas o transcripciones en un acta con decisiones y tareas.
+- [Actas de juntas y asociaciones](https://proskillkit.com/skill-actas-de-comunidad.html): Redacta convocatorias y actas con acuerdos, votos y tareas.
+- [Orden en la bandeja de entrada](https://proskillkit.com/skill-orden-de-correos.html): Clasifica correos, dice qué contestar hoy y prepara respuestas cortas.
+- [Informes que se leen](https://proskillkit.com/skill-informes-claros.html): Convierte datos y notas en un informe con la conclusión al principio.
+- [Manual de procedimientos](https://proskillkit.com/skill-procedimientos.html): Pasa a pasos claros una tarea que solo sabe hacer una persona.
+- [Propuesta comercial](https://proskillkit.com/skill-propuesta-comercial.html): Prepara propuestas y presupuestos con alcance, plazos y precio.
+- [Respuestas a reseñas](https://proskillkit.com/skill-respuestas-a-resenas.html): Contesta opiniones públicas sin discutir ni dar datos del cliente.
+- [Negociar con calma](https://proskillkit.com/skill-negociar-con-calma.html): Prepara una negociación: qué pides, qué cedes y cuándo te levantas.
+- [Cobro de facturas](https://proskillkit.com/skill-cobro-de-facturas.html): Reclama pagos pendientes paso a paso, sin perder las formas.
+- [Atención al cliente](https://proskillkit.com/skill-atencion-al-cliente.html): Contesta mensajes de clientes con una solución clara y el tono de tu negocio.
+- [Ficha de producto](https://proskillkit.com/skill-ficha-de-producto.html): Escribe fichas iguales en orden y honestas en todos tus productos.
+- [Preguntas antes de comprar](https://proskillkit.com/skill-preguntas-de-compra.html): Crea las preguntas y respuestas que faltan en una ficha de producto.
+- [Devoluciones y cambios](https://proskillkit.com/skill-devoluciones-y-cambios.html): Gestiona mensajes de devolución con pasos claros y sin marear.
+- [Plan de estudio](https://proskillkit.com/skill-plan-de-estudio.html): Organiza un temario y lo reajusta cuando te retrasas.
+- [Tutor paciente](https://proskillkit.com/skill-tutor-paciente.html): Enseña con preguntas y no da la solución a la primera.
+- [Tarjetas de repaso](https://proskillkit.com/skill-tarjetas-de-repaso.html): Convierte apuntes en preguntas cortas y un calendario de repaso.
+- [Revisor de textos](https://proskillkit.com/skill-revisor-de-textos.html): Corrige y aclara sin cambiar tu forma de escribir.
+- [Guiones de vídeo corto](https://proskillkit.com/skill-guiones-de-video.html): Escribe guiones con planos que se pueden grabar con el móvil.
+- [Calendario de contenido](https://proskillkit.com/skill-calendario-de-contenido.html): Organiza un mes de publicaciones que cabe en tu tiempo.
+- [Descripciones para crear imágenes](https://proskillkit.com/skill-descripcion-de-imagenes.html): Convierte una idea en una descripción clara para un generador de imágenes.
+- [Boletines por correo](https://proskillkit.com/skill-boletines.html): Escribe boletines cortos con una idea útil y un asunto honesto.
+- [Explicador de documentos](https://proskillkit.com/skill-explicador-de-documentos.html): Explica contratos, facturas y cartas oficiales en lenguaje sencillo.
+- [Reclamaciones por escrito](https://proskillkit.com/skill-reclamaciones.html): Prepara reclamaciones claras a empresas, con pruebas y petición concreta.
+- [Cuentas de casa](https://proskillkit.com/skill-presupuesto-familiar.html): Ordena gastos, detecta sorpresas y prepara un presupuesto realista.
+- [Menús y lista de la compra](https://proskillkit.com/skill-menus-y-compra.html): Planifica comidas con lo que hay en casa y hace la lista sin repetir.
+- [Viajes con calma](https://proskillkit.com/skill-viajes-con-calma.html): Prepara itinerarios posibles, con descansos y cosas por comprobar.
+- [Prompt a medida](https://proskillkit.com/skill-prompt-a-medida.html): Convierte una idea vaga en un prompt claro que puedes reutilizar.
+- [Ayuda con hojas de cálculo](https://proskillkit.com/skill-hojas-de-calculo.html): Escribe fórmulas, explica errores y ordena tablas.
+- [Limpieza de datos](https://proskillkit.com/skill-limpieza-de-datos.html): Detecta duplicados, formatos mezclados y huecos sin borrar nada a ciegas.
+- [Explicador de código](https://proskillkit.com/skill-explicador-de-codigo.html): Explica qué hace un programa y dónde puede fallar.
+- [Currículum honesto](https://proskillkit.com/skill-curriculum-honesto.html): Adapta un currículum a cada oferta sin inventar nada.
+- [Entrenador de entrevistas](https://proskillkit.com/skill-entrenador-de-entrevistas.html): Hace de entrevistador, escucha y mejora tus respuestas.
+- [Diseño web sin cara de plantilla](https://proskillkit.com/skill-diseno-web.html): Crea páginas con una idea propia y revisa móvil, contraste y textos antes de entregar.
+- [Ahorrar tokens y límite de uso](https://proskillkit.com/skill-ahorrar-tokens.html): Hace que Claude lea menos, repita menos y vaya al grano sin perder calidad.
+- [Presentaciones que se entienden](https://proskillkit.com/skill-presentaciones.html): Convierte apuntes en diapositivas con una idea cada una y notas para hablar.
+- [Contenido para Instagram](https://proskillkit.com/skill-contenido-instagram.html): Carruseles, Reels y textos a partir de lo que pasa de verdad en tu negocio.
+- [Preparador de oposiciones](https://proskillkit.com/skill-preparador-de-oposiciones.html): Test, supuestos y repasos sobre tu temario, citando siempre de dónde sale.
+- [Revisor de TFG](https://proskillkit.com/skill-revisor-de-tfg.html): Lee como un tutor exigente: señala los fallos y te deja arreglarlos a ti.
